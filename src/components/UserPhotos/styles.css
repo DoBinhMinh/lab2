@@ -1,0 +1,27 @@
+.user-photos-container {
+  padding: 8px;
+}
+
+.photo-card {
+  margin-bottom: 24px;
+}
+
+.photo-img {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.photo-divider {
+  margin: 12px 0 !important;
+}
+
+.comment-item {
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.comment-user {
+  text-decoration: none;
+  font-weight: bold;
+}

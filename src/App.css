@@ -1,0 +1,18 @@
+.main-grid {
+  margin-top: 64px;
+}
+
+.sidebar-paper {
+  min-height: calc(100vh - 64px);
+  border-radius: 0 !important;
+}
+
+.content-paper {
+  min-height: calc(100vh - 64px);
+  border-radius: 0 !important;
+  padding: 16px;
+}
+
+.welcome-text {
+  font-size: 18px;
+}
